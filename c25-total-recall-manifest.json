@@ -1,0 +1,28 @@
+{
+  "repo": "FacePrintPay/constellation25-mono",
+  "stack": [
+    ".md(3)",
+    ".json(3)",
+    ".yml(3)",
+    ".html(3)",
+    ".gitignore(1)"
+  ],
+  "what_it_does": "Sovereign AI \u2014 constellation25-mono | Constellation-25",
+  "file_count": 15,
+  "vercel_url": "https://constellation25-mono.vercel.app",
+  "total_recall_matches": [
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-sovereign-product/src/constellation25-mono/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-sovereign-product/src/constellation25-mono/videocourts/investor_deck/VALIDATION_CHECKLIST.md",
+    "recovered://ALL-FILES/termux_home/c25_monetization_pack/task_scaffolds/repo_chain_constellation25-mono_AiKre8tive-Stargate_docs_sovereign_manifesto.md",
+    "recovered://ALL-FILES/termux_home/c25_monetization_pack/task_scaffolds/repo_chain_constellation25-mono_FacePrintPay_FacePrintPay_artifacts_chat_20251211_230247_00_MANIFEST.md",
+    "recovered://ALL-FILES/termux_home/c25_monetization_pack/task_scaffolds/repo_chain_constellation25-mono_FacePrintPay_artifacts_chat_20251211_230247_00_MANIFEST.md",
+    "recovered://ALL-FILES/termux_home/c25_monetization_pack/task_scaffolds/repo_chain_constellation25-mono_sovereign-gtp_src_AiKre8tive-Stargate_docs_sovereign_manifesto.md",
+    "recovered://ALL-FILES/termux_home/github_sync/c25-sovereign-product/src/constellation25-mono/README.md",
+    "recovered://ALL-FILES/termux_home/github_sync/c25-sovereign-product/src/constellation25-mono/videocourts/investor_deck/VALIDATION_CHECKLIST.md",
+    "recovered://ALL-FILES/termux_home/repo_chain/constellation25-mono/INDEX_DISCOVERY.md",
+    "recovered://ALL-FILES/termux_home/repo_chain/constellation25-mono/Agentik/README.md",
+    "recovered://ALL-FILES/termux_home/repo_chain/constellation25-mono/Agentik/docs/README.md",
+    "recovered://ALL-FILES/termux_home/repo_chain/constellation25-mono/Agentik/docs/deployment.md"
+  ],
+  "synced_at": "2026-12-21T21:05:25.817181"
+}
